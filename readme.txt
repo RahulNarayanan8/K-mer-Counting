@@ -10,18 +10,18 @@ HOW TO RUN:
 Sequential:
 
 Compilation:
-gcc count_kmers.c read_fasta.c -o count_kmers
+gcc count_kmers.c read_fasta.c -o cpukmer
 
 Execution:
-./count_kmers ../../data/60M_bases.fa 17
+./cpukmer ../../data/600k_bases.fa 17
 
 Parallelized:
 
 Compilation:
-nvcc count_kmers_gpu.cu -o gpu_kmer -lm
+nvcc count_kmers_gpu.cu -o gpukmer -lm
 
 Execution:
-./gpu_kmer ../../data/60M_bases.fa 17
+./gpukmer ../../data/600k_bases.fa 17
 
 
 OTHER DETAILS:
